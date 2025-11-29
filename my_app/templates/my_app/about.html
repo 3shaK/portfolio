@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'my_app/style.css' %}">
+</head>
+<body>
+
+<nav>
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'about' %}" class="active">About</a>
+    <a href="{% url 'projects' %}">Projects</a>
+    <a href="{% url 'contact' %}">Contact</a>
+</nav>
+
+<section class="content-box">
+    <h1>About Me</h1>
+    <p>I’m a passionate student learning how to build websites and systems.</p>
+    <p>I enjoy creating simple and clean UI designs, and developing functional school projects using Django, Python, and HTML.</p>
+
+</body>
+</html>
+
+

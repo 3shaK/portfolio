@@ -1,0 +1,108 @@
+/* ----------- GLOBAL ----------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #00111f, #00304a, #004d73);
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #e5f4ff;
+}
+
+/* ----------- NAVBAR ----------- */
+nav {
+    width: 100%;
+    background: rgba(0, 35, 55, 0.6);
+    backdrop-filter: blur(12px);
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 2px 15px rgba(0,0,0,0.5);
+    z-index: 10;
+}
+
+nav a {
+    color: #82caff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: rgba(130, 202, 255, 0.15);
+}
+
+nav a.active {
+    border-bottom: 3px solid #4db8ff;
+}
+
+/* ----------- CONTENT BOX ----------- */
+.content-box {
+    margin-top: 140px;
+    width: 70%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+    color: #d9f2ff;
+
+    animation: fadeInUp 0.7s ease;
+}
+
+/* ----------- HERO SECTION ----------- */
+.hero {
+    margin-top: 180px;
+    text-align: center;
+    animation: fadeIn 1s ease;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #4db8ff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 22px;
+    color: #b3e6ff;
+}
+
+/* ----------- PROJECT CARDS ----------- */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.45);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* ----------- ANIMATIONS ----------- */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -4,21 +4,22 @@
     <meta charset="UTF-8">
     <title>Home</title>
     {% load static %}
-    <link rel="stylesheet" href="{% static 'my_app/style.css' %}">
+    <link rel="stylesheet" href="{% static 'my_app/css/style.css' %}">
 </head>
-<body>
+<body class="ocean-bg">
 
-<nav>
+<nav class="navbar">
     <a href="{% url 'home' %}" class="active">Home</a>
     <a href="{% url 'about' %}">About</a>
     <a href="{% url 'projects' %}">Projects</a>
     <a href="{% url 'contact' %}">Contact</a>
 </nav>
 
-<section class="hero">
-    <h1>Welcome to My Portfolio!</h1>
-    <p>I am Trisha Kaye Pollente ✨</p>
+<section class="hero fade-in">
+    <h1>Welcome to My Portfolio</h1>
+    <p>I am Trisha Kaye Pollente and Serafin Bernales ✨</p>
 </section>
 
 </body>
 </html>
+

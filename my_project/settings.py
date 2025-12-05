@@ -119,8 +119,4 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-STATICFILES_DIRS = [
-    BASE_DIR / "my_app" / "static",
-]
-
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

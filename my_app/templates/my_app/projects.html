@@ -4,40 +4,42 @@
     <meta charset="UTF-8">
     <title>Projects</title>
     {% load static %}
-    <link rel="stylesheet" href="{% static 'my_app/style.css' %}">
+    <link rel="stylesheet" href="{% static 'my_app/css/style.css' %}">
 </head>
-<body>
+<body class="ocean-bg">
 
-<nav>
+<nav class="navbar">
     <a href="{% url 'home' %}">Home</a>
     <a href="{% url 'about' %}">About</a>
     <a href="{% url 'projects' %}" class="active">Projects</a>
     <a href="{% url 'contact' %}">Contact</a>
 </nav>
 
-<section class="content-box">
+<section class="content-box fade-in">
     <h1>My Projects</h1>
 
     <div class="project-list">
-        <div class="project-card">
+
+        <div class="project-card fade-in">
             <h3>Registration System</h3>
             <p>A simple registration website using Django.</p>
         </div>
 
-        <div class="project-card">
+        <div class="project-card fade-in">
             <h3>Survey Website</h3>
             <p>Collects and stores survey responses using a database.</p>
         </div>
 
-        <div class="project-card">
+        <div class="project-card fade-in">
             <h3>Census/Population System</h3>
             <p>A school project that records resident information.</p>
         </div>
-    </div>
 
+    </div>
 </section>
 
 </body>
 </html>
+
 
 

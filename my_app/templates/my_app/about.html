@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <title>About</title>
     {% load static %}
-    <link rel="stylesheet" href="{% static 'my_app/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'my_app/css/style.css' %}?v=2">
 </head>
-<body class="ocean-bg">
+<body>
 
-<nav class="navbar">
+<nav>
     <a href="{% url 'home' %}">Home</a>
     <a href="{% url 'about' %}" class="active">About</a>
     <a href="{% url 'projects' %}">Projects</a>
@@ -16,10 +16,11 @@
 </nav>
 
 <section class="content-box fade-in">
-    <h1>About Us</h1>
-    <p>We're passionate students learning how to build websites and systems.</p>
-    <p>We enjoy creating clean UI designs and developing functional school projects using Django, Python, and HTML.</p>
+    <h1>About Me</h1>
+    <p>I am a passionate student learning how to build websites and systems.</p>
+    <p>I enjoy creating clean UI designs and developing functional projects using Django, Python, and HTML.</p>
 </section>
 
 </body>
 </html>
+

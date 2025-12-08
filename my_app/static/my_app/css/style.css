@@ -2,20 +2,22 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #00111f, #00304a, #004d73);
+    /* black -> deep purple -> deep pink gradient */
+    background: linear-gradient(135deg, #06070a 0%, #1a0014 40%, #330028 100%);
     min-height: 100vh;
 
     display: flex;
     flex-direction: column;
     align-items: center;
-    color: #e5f4ff;
+    color: #ffb3d9;
+    line-height: 1.6;
 }
 
 /* ----------- NAVBAR ----------- */
 nav {
     width: 100%;
-    background: rgba(0, 35, 55, 0.6);
-    backdrop-filter: blur(12px);
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
     padding: 15px 0;
     display: flex;
     justify-content: center;
@@ -23,86 +25,108 @@ nav {
     position: fixed;
     top: 0;
     left: 0;
-    box-shadow: 0px 2px 15px rgba(0,0,0,0.5);
-    z-index: 10;
+    box-shadow: 0px 2px 18px rgba(255, 20, 147, 0.12);
+    z-index: 1000;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: #82caff;
+    color: #ffb3d9;
     text-decoration: none;
     font-size: 18px;
     padding: 8px 15px;
-    border-radius: 5px;
-    transition: 0.3s ease;
+    border-radius: 6px;
+    transition: all 0.25s ease;
 }
 
 nav a:hover {
-    background: rgba(130, 202, 255, 0.15);
+    background: rgba(255, 102, 179, 0.10);
+    transform: translateY(-1px);
 }
 
 nav a.active {
-    border-bottom: 3px solid #4db8ff;
+    border-bottom: 3px solid #ff4da6;
+    padding-bottom: 5px;
+    color: #ffd9e8;
+    box-shadow: 0 6px 18px rgba(255, 77, 166, 0.06);
 }
 
-/* ----------- CONTENT BOX ----------- */
-.content-box {
-    margin-top: 140px;
-    width: 70%;
-    max-width: 900px;
-    background: rgba(255, 255, 255, 0.08);
-    padding: 40px;
-    border-radius: 22px;
-    box-shadow: 0 12px 28px rgba(0,0,0,0.5);
-    color: #d9f2ff;
-
-    animation: fadeInUp 0.7s ease;
-}
-
-/* ----------- HERO SECTION ----------- */
+/* ----------- HERO ----------- */
 .hero {
-    margin-top: 180px;
+    margin-top: 160px; /* clear fixed nav */
     text-align: center;
-    animation: fadeIn 1s ease;
+    width: 100%;
+    padding: 140px 20px;
+    box-sizing: border-box;
 }
 
 .hero h1 {
-    font-size: 48px;
-    color: #4db8ff;
+    font-size: 56px;
+    color: #ff4da6;
     margin-bottom: 15px;
+    text-shadow: 0 6px 28px rgba(51, 0, 40, 0.55);
+    letter-spacing: 1px;
 }
 
 .hero p {
     font-size: 22px;
-    color: #b3e6ff;
+    color: #ffd9e8;
+    margin: 0;
 }
 
-/* ----------- PROJECT CARDS ----------- */
+/* ----------- CONTENT BOX ----------- */
+.content-box {
+    margin-top: 80px;
+    width: 70%;
+    max-width: 900px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 12px 28px rgba(255, 20, 147, 0.12);
+    color: #ffd9e8;
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+}
+
+.content-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(255, 20, 147, 0.18);
+}
+
+/* ----------- PROJECT CARD ----------- */
 .project-list {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 24px;
 }
 
 .project-card {
-    background: rgba(255, 255, 255, 0.08);
-    padding: 25px;
-    border-radius: 20px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.45);
-    transition: 0.3s ease;
+    background: rgba(255,255,255,0.02);
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    transition: all 0.3s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
-    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(255, 20, 147, 0.2);
 }
 
 /* ----------- ANIMATIONS ----------- */
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+.fade-in {
+    animation: fadeIn 0.9s ease;
 }
 
-@keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------- RESPONSIVE ----------- */
+@media (max-width: 700px) {
+    .hero h1 { font-size: 32px; }
+    nav { gap: 18px; padding: 12px 0; }
+    .content-box { width: 92%; padding: 24px; margin-top: 60px; }
 }
